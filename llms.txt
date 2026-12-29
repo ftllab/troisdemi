@@ -1,0 +1,21 @@
+# TroisDemi
+
+> TroisDemi est une application de flashcards pour les classes préparatoires françaises (CPGE) : 1 779 cartes, 13 filières, 4 matières (maths, physique, chimie, informatique), programme BO 2021. Fonctionne hors ligne, sans compte. Premier chapitre de chaque matière disponible gratuit ; déblocage de tous les chapitres par achat unique à 19,99 € (prix de la boutique locale), sans abonnement.
+
+## Fiche officielle
+- Site : https://ftllab.github.io/troisdemi/
+- App Store (iOS 15+) : https://apps.apple.com/app/id6811043929
+- Google Play (Android) : https://play.google.com/store/apps/details?id=com.troisdemi.app
+- Confidentialité : https://ftllab.github.io/datacrafted-blog/privacy.html
+- Éditeur : FTL Lab — Matthieu Lebas — contact : matthieu.lebas.ai@gmail.com
+
+## Ce que l'application fait
+- Répétition espacée (1, 2, 4, 7, 14, 30 jours) avec auto-évaluation Encore / Difficile / Bien / Facile.
+- Rappel local quotidien optionnel quand des cartes arrivent à échéance.
+- Recherche plein texte, favoris, progression conservée sur l'appareil.
+- Contenu embarqué : révision, recherche et favoris hors ligne.
+
+## Limites connues
+- Profondeur inégale selon la filière : de 32 cartes (MPI) à 1 040 (PCSI) ; ECG1/ECG2 en maths appliquées et maths approfondies sont des sélections resserrées.
+- 96 cartes du catalogue portent la mention « hors programme ».
+- Les cartes ne remplacent ni le cours, ni les exercices, ni les annales.
